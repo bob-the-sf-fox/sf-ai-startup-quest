@@ -999,4 +999,19 @@ export const COMPANIES: Company[] = [
     sourceUrl: "https://withgauge.com",
     sourceLabel: "Gauge official website",
   },
+  {
+    slug: "coderabbit",
+    name: "CodeRabbit",
+    website: "https://coderabbit.ai",
+    shortDescription:
+      "AI-powered code review platform that delivers context-aware feedback on every pull request.",
+    whyItMatters:
+      "CodeRabbit cuts review time dramatically by summarizing PRs, flagging bugs, and suggesting fixes inline — used by thousands of dev teams worldwide.",
+    category: "Devtools",
+    locationLabel: "201 Spear St, San Francisco",
+    coordinates: [-122.391967, 37.791226],
+    founded: 2023,
+    sourceUrl: "https://coderabbit.ai/about",
+    sourceLabel: "CodeRabbit official website",
+  },
 ]
